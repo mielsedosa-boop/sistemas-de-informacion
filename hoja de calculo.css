@@ -1,0 +1,110 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, ifr)); /* la magia responsive*/
+    gap: grid;
+    padding: 1.5rem;
+    padding: 1.5rem;
+    width: 95%;
+    max-width: 1200px;
+    margin: 1rem auto;
+}
+
+.caja{
+    background-color: beige;
+    padding: 1.5rem;
+    border: 3px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+}
+
+.caja h3{
+    color: blueviolet;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.caja p{
+    color: red;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.caja img{
+    width: 150PX;
+    height: auto;
+    margin-top: 1rem;
+    border-radius: 8px;
+}
+body{
+    font-family: sans-serif;
+}
+a{
+    display: inline-block;
+    position: relative;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: rgb(154, 0, 209);
+    transition: all 0.3s ease;
+}
+a:hover{
+    background-color: rgba(154, 0, 209, 1);
+}
+.header{
+    position: relative;
+    background-color: white;
+    width: 100px;
+    min-height: 80px;
+    box-shadow: 4px 0px 20px 0px rgba(0, 0, 0, 2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header nav ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+.header nav a li{
+    font-size: 14px;
+    margin-left: 6px;
+}
+.submenu{
+    position: 100%;
+    background-color: white;
+    box-shadow: 4px 4px 20px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    max-height: 0;
+    transition: max-height 2s ease;
+    overflow: hidden;
+}
+.submenu.show{
+    max-height: 300px;
+}
+.submenu ul{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+}
+.submenu ul li{
+    position: relative;
+    display: block;
+    width: 100%;
+}
+.submenu ul li a{
+    width: 100%;
+}
+
+/*para el celular*/
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    
+    .contenedor {
+        grid-template-columns: 1fr; /*1 sola columna*/
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,106 @@
+.contenedor{
+
+    background-color: black;
+    padding: 5px;
+    width: 140px;
+    height: 790px;
+    margin: 1px;
+    border: 3px solid blueviolet ;
+    display: flex; 
+    flex-direction: column;
+}
+body{
+  background-image: url(imagenes/fondo-abstracto-oscuro_1048-1920.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  
+}
+.caja p{
+    color: red;
+    line-height: 0.2;
+    font-size: 12px;
+    text-align: left;
+    text-transform: lowercase;
+    text-decoration: dotted;
+    padding-top: 1px;
+}
+.caja s{
+    color: red;
+    line-height: 0.1;
+    font-size: 1rem;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+}
+#UP{
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+
+}
+
+.holographic-card {
+  width: 140px;
+  height: 100px;
+  background: #5ccfec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+  list-style: none;
+}
+
+.holographic-card h2 {
+  color: #0ff;
+  font-size: 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.holographic-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    0deg, 
+    transparent, 
+    transparent 30%, 
+    rgba(255, 0, 0, 0.3)
+  );
+  transform: rotate(-45deg);
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+
+.holographic-card:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px #e9080880;
+}
+
+.holographic-card:hover::before {
+  opacity: 1;
+  transform: rotate(-45deg) translateY(100%);
+}
+/*para el celular*/
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    
+    .contenedor {
+        grid-template-columns: 1fr; /*1 sola columna*/
+        padding: 1rem;
+    }
+}
